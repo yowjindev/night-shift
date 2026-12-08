@@ -162,6 +162,8 @@ If the run stopped early, `.night-shift/NIGHT_SHIFT_STATE.md` has the exact next
 
 These come from how Claude Code works, not from this skill. See [Wait for a usage limit to reset](https://code.claude.com/docs/en/interactive-mode#wait-for-a-usage-limit-to-reset).
 
+None of them is Claude asking you a question: Night Shift makes Claude decide on its own. They are Claude Code's own safety checks and waits, which a skill can't switch off.
+
 | Situation | What happens |
 |---|---|
 | 5-hour limit reached | Claude Code waits, then continues the same conversation after the reset |
@@ -169,8 +171,8 @@ These come from how Claude Code works, not from this skill. See [Wait for a usag
 | Weekly limit, or any reset more than 24 hours away | No automatic wait; the run ends and the state file is the handoff |
 | Computer slept more than about 30 minutes and the limit reset during that sleep | Claude Code waits for you to press <kbd>Enter</kbd> |
 | You quit Claude Code during the wait | The wait is cancelled and does not restart on resume |
-| A permission prompt appears | The run waits for an answer |
-| Auto mode blocks 3 actions in a row or 20 in total | Claude Code goes back to asking, so the run waits for an answer |
+| Claude Code asks you to approve a command or file edit (a permission prompt, not Claude asking a question) | The run waits until someone approves or denies it |
+| Auto mode blocks 3 actions in a row or 20 in total | Claude Code goes back to asking for approval, so the run waits until someone answers |
 | A `UserPromptSubmit` hook blocks the continuation prompt | The wait ends without continuing |
 
 Night Shift never buys usage credits or works around a limit.
