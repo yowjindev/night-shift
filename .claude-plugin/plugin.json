@@ -1,0 +1,20 @@
+{
+  "name": "night-shift",
+  "version": "1.0.0",
+  "description": "Unattended overnight mode for Claude Code: anti-loop limits, a five-attempt rule that never deletes failing tests, checkpoints that survive compaction and usage-limit resets, and a morning report.",
+  "author": {
+    "name": "yowjindev",
+    "url": "https://github.com/yowjindev"
+  },
+  "homepage": "https://github.com/yowjindev/night-shift",
+  "repository": "https://github.com/yowjindev/night-shift",
+  "license": "MIT",
+  "keywords": [
+    "autonomous",
+    "overnight",
+    "unattended",
+    "testing",
+    "checkpoint",
+    "usage-limit"
+  ]
+}

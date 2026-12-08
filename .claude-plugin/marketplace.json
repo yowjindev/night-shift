@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "night-shift",
+  "description": "Unattended overnight mode for Claude Code.",
+  "owner": {
+    "name": "yowjindev",
+    "url": "https://github.com/yowjindev"
+  },
+  "plugins": [
+    {
+      "name": "night-shift",
+      "description": "Let Claude work through your roadmap overnight, keep every failing test, and leave a morning report.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
